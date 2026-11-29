@@ -39,7 +39,7 @@ runs:
   coint_inverse_half_life: {config: configs/coint_eg_kalman.yaml, set: [sizing.scheme=inverse_half_life]}
   coint_vol_target: {config: configs/coint_eg_kalman.yaml, set: [sizing.scheme=vol_target]}
 
-  # The hedge (M7, interview question on delta and rolling OLS): static formation OLS and
+  # The hedge (M7: how delta was chosen, and why not rolling OLS): static formation OLS and
   # the Kalman filter an order of magnitude either side of the spec's delta = 1e-4.
   coint_static_hedge: {config: configs/coint_eg_kalman.yaml, set: [model.hedge=static]}
   coint_delta_1e-5: {config: configs/coint_eg_kalman.yaml, set: [model.kalman.delta=1.0e-5]}
