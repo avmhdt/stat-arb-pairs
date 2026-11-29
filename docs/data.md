@@ -65,4 +65,4 @@ Schemas are in `src/statarb/data/schemas.py` and checked on every write. Daily t
 
 ## Licensing
 
-Sharadar is under the owner's Personal Use License. Sharadar confirmed in writing on 2026-10-31 that public code, aggregate results and job-application use are allowed. Nothing security-level is published: `results/tables/` and `reports/` hold aggregates only, and CI rejects tracked Parquet files and security-level columns in committed tables (NFR-07). The DQ report under `reports/dq/` holds counts only. Stooq and EDGAR data are never redistributed either.
+Sharadar is under the owner's Personal Use License. Sharadar confirmed in writing on 2026-10-31 that public code, aggregate results and aggregate cross-checks are allowed. Nothing security-level is published: `results/tables/` and `reports/` hold aggregates only, and CI rejects tracked Parquet files and security-level columns in committed tables (NFR-07). The DQ report under `reports/dq/` holds counts only. Stooq and EDGAR data are never redistributed either.
